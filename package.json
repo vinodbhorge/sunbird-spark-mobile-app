@@ -78,7 +78,7 @@
     "react-router": "^5.3.4",
     "react-router-dom": "^5.3.4",
     "snyk": "^1.1301.2",
-    "uuid": "^13.0.0"
+    "uuid": "^14.0.0"
   },
   "devDependencies": {
     "@eslint/js": "^9.39.2",
@@ -106,7 +106,7 @@
     "eslint-plugin-react-hooks": "^7.0.1",
     "eslint-plugin-react-refresh": "^0.4.26",
     "globals": "^17.0.0",
-    "happy-dom": "^15.0.0",
+    "happy-dom": "^20.9.0",
     "jest-axe": "^10.0.0",
     "jsdom": "^27.4.0",
     "postcss": "^8.5.6",
